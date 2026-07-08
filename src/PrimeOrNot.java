@@ -4,6 +4,9 @@ public class PrimeOrNot {
 
 
     public static void main(String[] args) {
+
+        System.out.print("WELCOME TO PRIME OR NOT ");
+        System.out.print("\n");
             Scanner scan = new Scanner(System.in);
 
             System.out.print("Enter a number to check prime or not:  ");
