@@ -18,9 +18,9 @@ public class PrimeOrNot {
                         count++;
                 }
                 if (count == 2) {
-                        System.out.println("YES  " + num + " Prime number");
+                        System.out.println("YES " + num + " Prime number");
                     } else {
-                        System.out.println("NO  " + num + " Prime number");
+                        System.out.println("NOT " + num + " Prime number");
                     }
                 }
 
