@@ -4,8 +4,12 @@ public class PrimeOrNot {
 
 
     public static void main(String[] args) {
+
+        System.out.print("WELCOME TO PRIME OR NOT ");
+        System.out.print("\n");
             Scanner scan = new Scanner(System.in);
 
+            System.out.print("Enter a number to check prime or NOT A Prime Number:  ");
             System.out.print("Enter a number to check prime or not:  ");
             int num = scan.nextInt();
 
@@ -14,13 +18,13 @@ public class PrimeOrNot {
             if (num > 1)
             {
                 for (int i = 1; i <= num; i++) {
-                    if (num % i == 0)
+                    if (num % i ==0)
                         count++;
                 }
                 if (count == 2) {
-                        System.out.println("YES  " + num + " Prime number");
+                        System.out.println("YES " + num + " Prime number");
                     } else {
-                        System.out.println("NO  " + num + " Prime number");
+                        System.out.println("NOT " + num + " Prime number");
                     }
                 }
 
