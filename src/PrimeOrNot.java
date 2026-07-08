@@ -9,7 +9,7 @@ public class PrimeOrNot {
         System.out.print("\n");
             Scanner scan = new Scanner(System.in);
 
-            System.out.print("Enter a number to check prime or not:  ");
+            System.out.print("Enter a number to check prime or NOT A Prime Number:  ");
             System.out.print("Enter a number to check prime or not:  ");
             int num = scan.nextInt();
 
