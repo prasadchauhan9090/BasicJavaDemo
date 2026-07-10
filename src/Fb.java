@@ -2,23 +2,22 @@ public class Fb {
 
     public static void main(String[] args) {
 
+        //0 1 1 2 3 5 8 13 21
 
-        int n=0;
-        int m=1;
 
+        int a=0;
+        int b=1;
         int sum=0;
 
-        System.out.print(n+" "+m+" ");
+
+        for(int i=0;i<10;i++)
+        {
+            sum=a+b;
+            System.out.print(" "+sum+" ");
+            a=b;
+            b=sum;
 
 
-        for(int i=2;i<=15;i++) {
-
-            sum=n+m;
-
-            System.out.print(sum+" ");
-
-            n=m;
-            m=sum;
 
         }
 
